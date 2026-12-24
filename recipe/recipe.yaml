@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: atproto
-  version: "0.0.75"
+  version: "0.0.76"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/atproto-${{ version }}.tar.gz
-  sha256: 73d297c620170c48cc3bb8c1ac2ab22073d1e8ac69ef3cb2828e1f5bc3a25573
+  sha256: 18f24c9f0d644aed0c8ce4ea8fc2de4550f1d52cc71d617d5cdbe72b6dcb9d59
 
 build:
   number: 0
